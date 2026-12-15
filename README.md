@@ -10,7 +10,7 @@ A retail company operates three stores. Each store generates daily sales data in
 
 ## Architecture
 
-**Data Sources → Amazon S3 (Raw) → Python & Pandas → Amazon S3 (Processed / Rejected) → AWS Glue Crawler → AWS Glue Data Catalog → Amazon Athena → Analytical Reports**
+**Data Sources → Amazon S3 (Raw) → Amazon lambda (Python & Pandas) → Amazon S3 (Processed / Rejected) → AWS Glue Crawler → AWS Glue Data Catalog → Amazon Athena → Analytical Reports**
 
 ## Technologies Used
 
