@@ -110,7 +110,7 @@ def lambda_handler(event, context):
 
     # 5. Load
     if not valid_sales.empty:
-        wr.s3.to_parquet(
+        wr.s3.to_csv(
             df=valid_sales,
             path=f"s3://{bucket}/processed/sales/",
             mode="overwrite",
@@ -188,12 +188,18 @@ def lambda_handler(event, context):
 
         for report_name, sql in reports.items():
             report_path = f"s3://{bucket}/curated/sales_reports/{report_name}/"
-            wr.s3.delete_objects(path=report_path)
-            wr.athena.unload(
+            df = wr.athena.read_sql_query(
                 sql=sql,
                 database="company_retail_data",
-                file_format="PARQUET",
+                ctas_approach=False,
+                s3_output=f"s3://{bucket}/query_results/"
+            )
+            wr.s3.to_csv(
+                df=df,
                 path=report_path,
+                mode="overwrite",
+                dataset=True,
+                index=False
             )
 
     return {"statusCode": 200, "crawlerStatus": status}
