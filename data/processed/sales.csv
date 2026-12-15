@@ -1,0 +1,30 @@
+transaction_id,transaction_date,product_id,product_name,category,quantity,unit_price,customer_id,payment_method,store_id,total_amount
+T001,2026-11-01,P101,chocolate cake,bakery,2.0,250.0,C001,Card,001,500.0
+T002,2026-11-01,P102,vanilla cupcake,bakery,4.0,80.0,C002,UPI,001,320.0
+T003,2026-11-02,P103,cold coffee,beverages,1.0,120.0,C003,Cash,001,120.0
+T004,2026-11-02,P104,choco cookie,snacks,3.0,45.0,C004,Card,001,135.0
+T005,2026-11-03,P101,chocolate cake,bakery,1.0,250.0,C005,UPI,001,250.0
+T006,2026-11-03,P105,brownie,bakery,2.0,90.0,C006,Cash,001,180.0
+T007,2026-11-04,P106,lemon tea,beverages,2.0,60.0,C007,Card,001,120.0
+T008,2026-11-04,P102,vanilla cupcake,bakery,2.0,80.0,C008,UPI,001,160.0
+T009,2026-11-05,P107,potato chips,snacks,5.0,30.0,C009,Cash,001,150.0
+T011,2026-11-06,P108,muffin,bakery,2.0,75.0,C011,UPI,001,150.0
+T101,2026-11-01,P201,veg sandwich,food,2.0,140.0,C101,UPI,002,280.0
+T102,2026-11-01,P202,masala tea,beverages,3.0,35.0,C102,Cash,002,105.0
+T103,2026-11-02,P203,cheese sandwich,food,1.0,170.0,C103,Card,002,170.0
+T104,2026-11-02,P204,water bottle,beverages,2.0,20.0,C104,Cash,002,40.0
+T105,2026-11-03,P201,veg sandwich,food,1.0,140.0,C105,UPI,002,140.0
+T106,2026-11-03,P205,french fries,snacks,2.0,90.0,C106,Card,002,180.0
+T107,2026-11-04,P206,fruit juice,beverages,1.0,95.0,C107,UPI,002,95.0
+T109,2026-11-05,P207,paneer roll,food,2.0,110.0,C109,Cash,002,220.0
+T112,2026-11-06,P209,samosa,food,2.0,25.0,,Cash,002,50.0
+T201,2026-11-01,P301,vanilla shake,drinks,2.0,130.0,C201,Card,003,260.0
+T202,2026-11-01,P302,chicken burger,meals,1.0,220.0,C202,UPI,003,220.0
+T203,2026-11-02,P303,french fries,snacks,2.0,100.0,C203,Cash,003,200.0
+T204,2026-11-02,P304,iced tea,drinks,2.0,75.0,C204,Card,003,150.0
+T205,2026-11-03,P305,brownie,dessert,1.0,95.0,C205,UPI,003,95.0
+T206,2026-11-03,P301,vanilla shake,drinks,1.0,130.0,C206,Cash,003,130.0
+T207,2026-11-04,P306,veg burger,meals,2.0,180.0,C207,Card,003,360.0
+T208,2026-11-04,P307,mineral water,drinks,3.0,20.0,C208,Cash,003,60.0
+T210,2026-11-05,P302,chicken burger,meals,1.0,220.0,C210,CARD,003,220.0
+T211,2026-11-06,P309,garlic bread,snacks,2.0,85.0,C211,Cash,003,170.0

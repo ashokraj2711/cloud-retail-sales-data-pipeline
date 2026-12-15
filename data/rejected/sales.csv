@@ -1,0 +1,8 @@
+transaction_id,transaction_date,product_id,product_name,category,quantity,unit_price,customer_id,payment_method,store_id,reason
+T010,2026-11-05,P103,cold coffee,beverages,,120.0,C010,Card,001,MISSING_QUANTITY
+T011,2026-11-06,P108,muffin,bakery,2.0,75.0,C011,UPI,001,DUPLICATE_TRANSACTION
+T108,2026-11-04,P203,cheese sandwich,food,-1.0,170.0,C108,Card,002,INVALID_QUANTITY
+T110,,P202,masala tea,beverages,2.0,35.0,C110,UPI,002,MISSING_TRANSACTION_DATE
+T111,2026-11-06,P208,veg puff,food,3.0,0.0,C111,Cash,002,INVALID_UNIT_PRICE
+T209,2026-11-05,P308,ice cream,dessert,1.0,,C209,UPI,003,MISSING_UNIT_PRICE
+T212,2026-11-06,P310,pasta,meals,1.0,,C212,UPI,003,MISSING_UNIT_PRICE
