@@ -1,0 +1,13 @@
+transaction_id,transaction_date,product_id,product_name,category,quantity,unit_price,customer_id,payment_method
+T101,2026-11-01,P201,Veg Sandwich,Food,2,140,C101,UPI
+T102,2026-11-01,P202,Masala Tea,Beverages,3,35,C102,Cash
+T103,2026-11-02,P203,Cheese Sandwich,Food,1,170,C103,Card
+T104,2026-11-02,P204,Water Bottle,Beverages,2,20,C104,Cash
+T105,2026-11-03,P201,Veg Sandwich,Food,1,140,C105,UPI
+T106,2026-11-03,P205,French Fries,Snacks,2,90,C106,Card
+T107,2026-11-04,P206,Fruit Juice,Beverages,1,95,C107,UPI
+T108,2026-11-04,P203,Cheese Sandwich,Food,-1,170,C108,Card
+T109,2026-11-05,P207,Paneer Roll,Food,2,110,C109,Cash
+T110,not-a-date,P202,Masala Tea,Beverages,2,35,C110,UPI
+T111,2026-11-06,P208,Veg Puff,Food,3,0,C111,Cash
+T112,2026-11-06,P209,Samosa,Food,2,25,,Cash
