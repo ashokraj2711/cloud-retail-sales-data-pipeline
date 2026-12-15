@@ -1,0 +1,13 @@
+transaction_id,transaction_date,product_id,product_name,category,quantity,unit_price,customer_id,payment_method
+T201,2026-11-01,P301,Vanilla Shake,Drinks,2,130,C201,Card
+T202,2026-11-01,P302,Chicken Burger,Meals,1,220,C202,UPI
+T203,2026-11-02,P303,French Fries,Snacks,2,100,C203,Cash
+T204,2026-11-02,P304,Iced Tea,Drinks,2,75,C204,Card
+T205,2026-11-03,P305,Brownie,Dessert,1,95,C205,UPI
+T206,2026-11-03,P301,Vanilla Shake,Drinks,1,130,C206,Cash
+T207,2026-11-04,P306,Veg Burger,Meals,2,180,C207,Card
+T208,2026-11-04,P307,Mineral Water,Drinks,3,20,C208,Cash
+T209,2026-11-05,P308,Ice Cream,Dessert,1,abc,C209,UPI
+T210,2026-11-05,P302,Chicken Burger,Meals,1,220,C210,CARD
+T211,2026-11-06,P309,Garlic Bread,Snacks,2,85,C211,Cash
+T212,2026-11-06,P310,Pasta,Meals,1,,C212,UPI
